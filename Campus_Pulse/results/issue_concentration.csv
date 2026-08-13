@@ -1,0 +1,9 @@
+issue,total_occurrences,top_location,location_concentration,top_time,time_concentration
+Internet Connectivity,8,Computer Lab,0.75,Morning,0.75
+Canteen Seating,3,Canteen,1.0,Afternoon,1.0
+Canteen Service,1,Canteen,1.0,Afternoon,1.0
+Projector Problem,2,Room 204,1.0,Morning,1.0
+Assignment Clarity,2,Classroom,1.0,Morning,0.5
+Library Noise,2,Library,1.0,Afternoon,1.0
+Water Availability,2,Lab 3,1.0,Afternoon,1.0
+Classroom Seating,1,Classroom,1.0,Morning,1.0

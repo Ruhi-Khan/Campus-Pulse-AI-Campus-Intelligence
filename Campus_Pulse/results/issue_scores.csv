@@ -1,0 +1,9 @@
+issue,frequency,high_severity_cases,average_similarity,high_confidence_cases,silent_issue_score
+Internet Connectivity,8,2,0.335,0,78
+Projector Problem,2,0,0.604,1,59
+Water Availability,2,1,0.768,2,58
+Assignment Clarity,2,0,0.333,0,48
+Classroom Seating,1,0,0.828,1,43
+Canteen Seating,3,0,0.531,1,40
+Library Noise,2,1,0.5,0,40
+Canteen Service,1,0,0.51,0,25
